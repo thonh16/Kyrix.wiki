@@ -20,7 +20,7 @@ docker build -t asah/pg11-plv8 . -f Dockerfile-pg11-plv8
 ```
 
 
-# Run project
+## Run Kyrix application.
 
 - Clone source from https://github.com/it2011-advanced-database/Kyrix to your local.
 ```shell
