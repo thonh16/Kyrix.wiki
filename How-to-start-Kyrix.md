@@ -46,6 +46,36 @@ docker-compose up -d db
 ```shell
 docker-compose up -d kyrix
 ```
+- Add NBA project to Kyrix.
+  - Change directory to nba folder.
+    ```shell
+    cd compiler/examples/nba
+    ```
+  - Copy the compile script into the working directory.
+    ```shell
+    cp ../../../docker-scripts/compile.sh compile.sh
+    ```
+  - Make the compile script runnable. 
+    ```shell
+    chmod +x compile.sh
+    ```
+  - Add nba project to Kyrix application. 
+    ```shell
+    sudo ./compile.sh listings.js
+
+    ### Output
+    # connected
+    # connected
+    # project table created
+    # old project record deleted
+    # new project record inserted
+    # { host: 'localhost',
+    #   port: '8000',
+    #   path: '/project',
+    #   method: 'POST',
+    #   headers: { 'Content-Type': 'application/x-www-form-urlencoded' } }
+    # Response: Good, updating main project.
+    ```
 - Open new terminal to see the logs of `Kyrix` application.
 ```shell
 docker logs -f kyrix_kyrix_1
